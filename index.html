@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZHU WENJIE — Mobile Programming e-Portfolio</title>
+<style>
+  :root {
+    --green-900: #0B3D2E;
+    --green-700: #0D631B;
+    --green-500: #2E7D32;
+    --green-100: #E8F5E9;
+    --text: #1B1B1B;
+    --muted: #5A6B5D;
+    --bg: #F7FBF0;
+    --card: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--green-700); }
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--green-900);
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    justify-content: center;
+    padding: 0.9rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  }
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    opacity: 0.9;
+  }
+  nav a:hover { opacity: 1; text-decoration: underline; }
+  header {
+    background: linear-gradient(135deg, var(--green-700), var(--green-500));
+    color: #fff;
+    padding: 3rem 1.25rem 2.5rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+  header p { margin: 0.25rem 0; opacity: 0.95; }
+  section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+  }
+  section h2 {
+    color: var(--green-900);
+    border-left: 6px solid var(--green-500);
+    padding-left: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 10px rgba(13, 99, 27, 0.08);
+  }
+  .card h3 { margin-top: 0; color: var(--green-900); }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.75rem; }
+  .video-link {
+    position: relative;
+    display: block;
+    margin: 0.75rem 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #000;
+  }
+  .video-link img {
+    width: 100%;
+    display: block;
+  }
+  .play-badge {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--green-700);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.55rem 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+  }
+  .btn:hover { background: var(--green-900); }
+  ul { padding-left: 1.2rem; }
+  footer {
+    background: var(--green-900);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.5rem; }
+    section { padding: 2rem 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#labs">Labs</a>
+  <a href="#projects">Projects</a>
+  <a href="#reflection">Reflection</a>
+  <a href="#skills">Skills</a>
+  <a href="#resources">Resources</a>
+</nav>
+
+<header id="home">
+  <h1>ZHU WENJIE</h1>
+  <p>Matric No: A206273</p>
+  <p>Computer Science (Software Technology)</p>
+  <p>Instructor: Dr Norizal</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a Computer Science (Software Technology) student interested in mobile development. This semester I learned Jetpack Compose, Room, Retrofit, and Firebase, and I want to build simple apps that support sustainable habits.</p>
+    <p><strong>SDG:</strong> SDG 13 — Climate Action, because small daily actions become easier to sustain when they are visible and tracked.</p>
+  </div>
+</section>
+
+<section id="labs">
+  <h2>Lab Submissions</h2>
+
+  <div class="card">
+    <h3>Lab 1 — UI</h3>
+    <p class="meta">Static layout with Column, Row, Box</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=tMCgldE5ALs" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/tMCgldE5ALs/hqdefault.jpg" alt="Lab 1 UI Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <p>Learned Column, Row, and Box by building a static login screen. Nesting was confusing at first, but it became clear after practice.</p>
+  </div>
+
+  <div class="card">
+    <h3>Lab 2 — Interaction</h3>
+    <p class="meta">TextField, Button, and mutableStateOf</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=ztUT8YizXNc" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/ztUT8YizXNc/hqdefault.jpg" alt="Lab 2 Interaction Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <p>Added TextField and Button with <code>mutableStateOf</code>. The key idea was that state changes trigger recomposition.</p>
+  </div>
+
+  <div class="card">
+    <h3>Lab 3 — Material Design</h3>
+    <p class="meta">Theme, colors, typography, shapes</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=QO8nC8Xhtjc" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/QO8nC8Xhtjc/hqdefault.jpg" alt="Lab 3 Material Design Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <p>Applied Material 3 theming with custom colors and typography, so every screen shares the same green climate theme.</p>
+  </div>
+
+  <div class="card">
+    <h3>Lab 4 — Navigation</h3>
+    <p class="meta">Navigation Compose and ViewModel</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=UuKkdwle8wk" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/UuKkdwle8wk/hqdefault.jpg" alt="Lab 4 Navigation Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <p>Set up Navigation Compose with multiple routes. The hardest part was hoisting the ViewModel so all screens share one instance.</p>
+  </div>
+
+  <div class="card">
+    <h3>Lab 5 — Room</h3>
+    <p class="meta">Room Database, DAO, Repository, ViewModel</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=9m5TRWMme84" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/9m5TRWMme84/hqdefault.jpg" alt="Lab 5 Room Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <p>Integrated Room with Entity, DAO, Database, Repository, and ViewModel. Seeing data survive restart in Database Inspector was satisfying.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Project 1 — SDG 13 Climate Action</h3>
+    <p class="meta">App Name: a206273_ZhuWenjie_DrNorizal_Project1</p>
+    <p><strong>Problem:</strong> Students want to reduce their carbon footprint but lack a simple tool to log eco-friendly actions.</p>
+    <p><strong>Lessons Learned:</strong> Learned to extend a five-screen app with Navigation and a shared ViewModel. Keeping state consistent across screens was the main challenge.</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=d3SVHl2leyk" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/d3SVHl2leyk/hqdefault.jpg" alt="Project 1 VSR Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <a class="btn" href="https://github.com/Thearac/A206273_ZhuWenjie_DrNorizal_Project1" target="_blank" rel="noopener">View on GitHub</a>
+  </div>
+
+  <div class="card">
+    <h3>Project 2 — SDG 13 Climate Action</h3>
+    <p class="meta">App Name: a206273_ZhuWenjie_DrNorizal_Project2</p>
+    <p><strong>Problem:</strong> The app now adds live air quality data, GPS tagging, and a community feed to make climate action more connected.</p>
+    <p><strong>Lessons Learned:</strong> Integrated Room, Retrofit, GPS, and Firebase. The hardest part was passing GPS coordinates from the Sensor screen back to the Add Action form, solved with <code>savedStateHandle</code>.</p>
+    <a class="video-link" href="https://www.youtube.com/watch?v=BQFOYR1S3z8" target="_blank" rel="noopener">
+      <img src="https://img.youtube.com/vi/BQFOYR1S3z8/hqdefault.jpg" alt="Project 2 VSR Video Thumbnail">
+      <span class="play-badge">▶ Watch on YouTube</span>
+    </a>
+    <a class="btn" href="https://github.com/Thearac/A206273_ZhuWenjie_DrNorizal_Project2" target="_blank" rel="noopener">View on GitHub</a>
+  </div>
+</section>
+
+<section id="reflection">
+  <h2>Reflection &amp; Learning Journey</h2>
+  <div class="card">
+    <p>From a static card in Lab 1 to a seven-screen app in Project 2, I learned how MVVM layers work together. Many errors — Room's KSP conflict, a double-pop in the Sensor screen, Retrofit parsing — taught me more than the tutorials did. I also realized a real app needs persistence, network, sensors, and cloud sharing, not just UI.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills &amp; Tech Stack</h2>
+  <div class="card">
+    <ul>
+      <li>Kotlin, Jetpack Compose, Navigation Compose</li>
+      <li>ViewModel, StateFlow, Room</li>
+      <li>Retrofit, Gson, Open-Meteo API</li>
+      <li>Firebase Firestore, Google Play Services Location, Material 3</li>
+    </ul>
+  </div>
+</section>
+
+<section id="resources">
+  <h2>Resources &amp; References</h2>
+  <div class="card">
+    <ul>
+      <li>Open-Meteo Air Quality API — <a href="https://air-quality-api.open-meteo.com/" target="_blank" rel="noopener">air-quality-api.open-meteo.com</a></li>
+      <li>Firebase Firestore — <a href="https://firebase.google.com/docs/firestore" target="_blank" rel="noopener">firebase.google.com/docs/firestore</a></li>
+      <li>Retrofit — <a href="https://square.github.io/retrofit/" target="_blank" rel="noopener">square.github.io/retrofit</a></li>
+      <li>Room — <a href="https://developer.android.com/training/data-storage/room" target="_blank" rel="noopener">developer.android.com/training/data-storage/room</a></li>
+      <li>AI was used for syntax checking and debugging; all app logic and layout decisions were my own.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 ZHU WENJIE (A206273). All rights reserved.
+</footer>
+
+</body>
+</html>
